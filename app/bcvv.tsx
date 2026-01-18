@@ -141,7 +141,6 @@ export default function Homepage() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50">
       <div className="max-w-7xl mx-auto p-4 md:p-8">
-        {/* Header */}
         <div className="bg-white rounded-3xl shadow-xl p-6 md:p-8 mb-6 border border-indigo-100">
           <div className="text-center">
             <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-2xl mb-4">
@@ -156,7 +155,6 @@ export default function Homepage() {
           </div>
         </div>
 
-        {/* Upload Section */}
         <div className="bg-white rounded-3xl shadow-xl p-6 md:p-8 mb-6 border border-indigo-100">
           <div className="grid md:grid-cols-2 gap-4 md:gap-6 mb-6">
             <FileUploadBox
@@ -213,12 +211,9 @@ export default function Homepage() {
           </div>
         </div>
 
-        {/* Results Section */}
         {result && (
           <div className="space-y-6">
-            {/* Summary Cards */}
 
-            {/* Info Box */}
             <div className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl p-6 border-2 border-indigo-200">
               <div className="flex items-start gap-4">
                 <div className="bg-indigo-600 rounded-xl p-3 flex-shrink-0">
@@ -249,7 +244,6 @@ export default function Homepage() {
               </div>
             </div>
 
-            {/* Filter and Actions */}
             <div className="bg-white rounded-3xl shadow-xl p-6 border border-indigo-100">
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div className="flex flex-col sm:flex-row gap-3">
@@ -291,7 +285,6 @@ export default function Homepage() {
               </p>
             </div>
 
-            {/* Changes Table */}
             <div className="bg-white rounded-3xl shadow-xl overflow-hidden border border-indigo-100">
               <div className="overflow-x-auto">
                 <table className="w-full">
@@ -408,7 +401,6 @@ export default function Homepage() {
         )}
       </div>
 
-      {/* Image Modal */}
       {selectedImage && (
         <div 
           className="fixed inset-0 bg-black bg-opacity-95 flex items-center justify-center z-50 p-4 animate-fadeIn"
